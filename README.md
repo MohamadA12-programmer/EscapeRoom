@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Virtual Escape Room Game 🎮
 
 A full-stack interactive web-based escape room game featuring multiple puzzle rooms, real-time leaderboard, and competitive gameplay.
@@ -236,3 +237,6 @@ For questions or feedback, please open an issue on GitHub.
 ---
 
 **Enjoy the game and good luck escaping! 🚪🔓**
+=======
+# EscapeRoom
+>>>>>>> b2cdf4dc81b06cab6e9b76691c25a12aba717486
