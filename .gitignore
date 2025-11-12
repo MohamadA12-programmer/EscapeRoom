@@ -1,0 +1,46 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# PHP
+*.log
+*.cache
+
+# Database Configuration (Optional - uncomment if you want to exclude config)
+# BackEnd/config.php
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# Node Modules (if you add npm later)
+node_modules/
+package-lock.json
+
+# Environment Variables
+.env
+.env.local
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# System Files
+*.lnk

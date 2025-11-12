@@ -1,0 +1,6 @@
+**WEB Project**
+
+This Project is made Using Vs Code , I used HTML,CSS and JavaScript as my main language for building this website and i used Opera browser as my testing site, in each folder u will find the code for each page of the website with their assets since the website is about a virtual escape room. I tested on a different browser like Microsoft edge and Chrome and its working, since there are a lot of assets(ex; Audios, Images), I will provide the links for each in the LINKS text document, that way you will know how i was able to build this website from scratch. No Extensions needed only the go live extension (if you are  using Vs Code) just to test and see how the website works. Everything is included in the zip file.
+
+
+-For each folder there is a link text document that has links for each image and audio used on the website. 

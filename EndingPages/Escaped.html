@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>You Escaped!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Escaped.css">
+</head>
+<body>
+
+  <h1 id="typewriter"></h1>
+  <div id="final-time"></div>
+
+  <div class="btn-container">
+    <button onclick="window.location.href='../indexPage/index.php'">🏠 Go Home</button>
+    <button onclick="window.location.href='../leaderboardPage/Lboard.php'">☠️ Check Scores</button>
+  </div>
+  <video id="background-video" autoplay loop playsinline muted>
+    <source src="./video/Escapedanim.mp4" type="video/mp4">
+  </video>
+
+  <audio id="bg-audio" autoplay loop>
+    <source src="./audio/Running.mp3" type="audio/mp3">
+  </audio>
+  
+  <audio id="heartbeat-audio" autoplay>
+    <source src="./audio/Heartbeat.mp3" type="audio/mp3">
+  </audio>
+  
+
+  <script src="Escaped.js"></script>
+</body>
+</html>

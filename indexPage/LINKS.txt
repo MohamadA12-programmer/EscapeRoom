@@ -1,0 +1,27 @@
+**IndexPage**
+
+*Images*:
+-index: AI Generated photo(Chat Gpt)
+
+-index_v2: is the edited version of index.jpg where i use Kapwing(online video editing)  to transform it to an mp4 video and add to it some effects like thunder and rain.
+
+-Icons: taken from a website called Flaticon
+
+*Audio*:
+-the rain and thunder sound:https://www.youtube.com/watch?v=aLAxN3iBiO0&t=2s
+
+-the background music: https://www.youtube.com/watch?v=5oF5lS0sajs&list=PLfP6i5T0-DkI74kb_BWxYNZRjIvF1D4Lp
+
+
+I used Audacity to edit the audio specifically for the rain and thunder because it was 8 hours long so i had to crop it .
+
+I used Kapwing to edit the image and making it into an animation with effects in the background.
+
+
+
+
+- kapwing link: https://www.bing.com/ck/a?!&&p=f0712dbd3e25d85667d65a59ddf591e58bb66bd69a5d80cd024f2bc2069bdd85JmltdHM9MTc0MDc4NzIwMA&ptn=3&ver=2&hsh=4&fclid=0ca9d66a-bd1a-6d48-2e36-c36bbc836cbb&psq=kapwing&u=a1aHR0cHM6Ly93d3cua2Fwd2luZy5jb20v&ntb=1
+
+- Audacity Link:https://www.bing.com/ck/a?!&&p=9da472c8e071fc88ab12e180fb33d79ccf75c66c4238f1610f0dbcf2f6f2647fJmltdHM9MTc0MDc4NzIwMA&ptn=3&ver=2&hsh=4&fclid=0ca9d66a-bd1a-6d48-2e36-c36bbc836cbb&psq=audacity&u=a1aHR0cHM6Ly93d3cuYXVkYWNpdHl0ZWFtLm9yZy9kb3dubG9hZC8&ntb=1
+
+-Flaticon link:https://www.bing.com/ck/a?!&&p=b6d4db2c8f0a7aeed4c7604acab73ffee27c9746dbb175baed24dbbf9d6531bcJmltdHM9MTc0MDc4NzIwMA&ptn=3&ver=2&hsh=4&fclid=0ca9d66a-bd1a-6d48-2e36-c36bbc836cbb&psq=icons+free&u=a1aHR0cHM6Ly93d3cuZmxhdGljb24uY29tLw&ntb=1

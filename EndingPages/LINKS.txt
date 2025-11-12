@@ -1,0 +1,14 @@
+**Audio**
+----------
+- GameOveraudio: taken from a youtube video  link: https://www.youtube.com/watch?v=AuhYI1LZ3LI
+
+- HeartBeat: taken from a youtube video  link: https://www.youtube.com/watch?v=9zw6eZEBp30
+
+- Running: taken from a youtube video  link: https://www.youtube.com/watch?v=cooVvsgS06E
+
+
+**Video**
+---------
+-GameOveranim: taken from a youtube video  Link: https://www.youtube.com/watch?v=AuhYI1LZ3LI
+
+-Escapedanim: AI Generated Photo from Chatgpt then used an Ai called yeschat.ai to animate the generated picture.

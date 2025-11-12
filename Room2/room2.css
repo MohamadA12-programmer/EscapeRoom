@@ -1,0 +1,35 @@
+body {
+    background-image: url('../Room2/Images/Room2.jpg');
+    font-family: 'Cutive Mono', monospace;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 80%;
+}
+
+.popup a {
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+}
+.popup a:hover {
+    text-decoration: underline;
+}
+.popup a:active {
+    color: rgb(71, 7, 7);
+}

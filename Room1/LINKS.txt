@@ -1,0 +1,21 @@
+**Room1**
+
+*Images*:
+-Icons(arrow,house): are take from a website called Flaticon
+
+-Backgroundimage(room1.png):https://www.artstation.com/artwork/dOR6dW
+
+-AI generated Images(Trashcan, CARD, Corridor)
+
+-Boxcutter: Google Images
+
+-built assets: smalldesk, desk open(these images were generated using blender)
+
+-taken assets: paper,paper2,paper3,paper5,pictures,glasses,keyroom1,key1(taken from an escape room template)
+
+
+*Audio*:
+-flickerlight:https://www.youtube.com/watch?v=VTWng8ZMz4U
+
+
+taken assets Link:https://genially.com/template/horror-escape-room/

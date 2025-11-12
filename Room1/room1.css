@@ -1,0 +1,541 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.timer-display {
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(203, 1, 1);
+    position: center;
+    top: 20px;
+    right: 20px;
+}
+
+
+.flicker-effect {
+    position: relative;
+}
+
+.flicker-image {
+    width: 100%;
+    height: auto;
+    animation: flicker1 2s infinite alternate;
+}
+
+@keyframes flicker1 {
+    0% {
+        opacity: 1;
+        filter: brightness(100%);
+    }
+    20% {
+        opacity: 0.9;
+        filter: brightness(110%);
+    }
+    40% {
+        opacity: 0.7;
+        filter: brightness(90%);
+    }
+    60% {
+        opacity: 1;
+        filter: brightness(100%);
+    }
+    80% {
+        opacity: 0.8;
+        filter: brightness(80%);
+    }
+    100% {
+        opacity: 0.9;
+        filter: brightness(110%);
+    }
+}
+
+
+
+
+@keyframes flicker {
+    0%, 100% { opacity: 1; }
+    40% { opacity: 0.2; }
+    60% { opacity: 0.8; }
+}
+
+#continue {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(223, 11, 11);
+    text-transform: uppercase;
+    cursor: pointer;
+    animation: flicker 1.5s infinite;
+    text-decoration: none;
+    border: none;
+    background: none;
+    display: inline-block;
+}
+
+#continue:hover {
+    color: red;
+    animation: none; /* Stops flickering */
+}
+
+#continue:active {
+    color: rgb(81, 4, 4);
+    animation: none;
+}
+
+#continue:focus {
+    outline: none;
+}
+
+#Next-button {
+    position: absolute;
+    top: 150px;
+    left: 900px;
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 25px;
+    transform: rotate(-90deg);
+    background-color: rgba(255, 4, 4, 0.7); 
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#Next-button img {
+    width: 40px; 
+    height: 40px;
+    color: rgb(248, 0, 0);
+    border-radius: 50%;
+    padding: 10px;
+    
+}
+
+#Next-button img:hover {
+    background-color: rgba(105, 9, 9, 0.9);
+}
+
+#Next-button img:active {
+    background-color: rgba(56, 4, 4, 0.9);
+}
+
+
+#home-button {
+    position: absolute;
+    top: 10px;
+    left: 1150px;
+    padding: 10px;
+    background-color: rgba(255, 4, 4, 0.7);
+    color: white;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000; 
+}
+
+#home-button img {
+    width: 24px;
+    height: 24px;
+}
+
+#home-button:hover {
+    background-color: rgba(105, 9, 9, 0.9);
+}
+
+#home-button:active {
+    background-color: rgba(56, 4, 4, 0.9);
+}
+
+#desk-text {
+    font-family: 'Cutive Mono', monospace;  
+    font-size: 20px;  
+    color: white; 
+    text-align: center; 
+    position: absolute;  
+    top: 5%;  
+    left: 35%;  
+}
+/* --- General Styling --- */
+body {
+    font-family: 'Cutive Mono', monospace;
+    text-align: center;
+    background-color: black;
+    overflow: hidden;
+}
+
+/* --- Story Overlay --- */
+#overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    font-size: 1.5rem;
+    opacity: 1;
+    transition: opacity 2s ease-out;
+}
+
+.story {
+    animation: fadeIn 3s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* --- Hide Game Room Initially --- */
+#game-room {
+    display: none;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#room-bg {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+area {
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+area:focus,
+area:active {
+    outline: none;
+    border: none;
+}
+
+/* --- Popup Clues --- */
+#popup {
+    display: none;  /* Hidden by default */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}  
+
+
+#close-popup {
+    color: rgb(236, 227, 227);
+    background-color: #b50315;
+    margin-top: 15px;
+}
+#close-popup:hover {
+    background-color: #810713;
+}
+
+#close-popup:active {
+    background-color: #390d12;
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- Inventory Section --- */
+#inventory {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: rgb(196, 6, 6);
+    padding: 10px;
+    border-radius: 10px;
+    max-height: 200px;
+    width: 250px;
+    overflow-y: auto;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.7);
+    font-size: 1.1rem;
+}
+
+#inventory h3 {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+#inventory-list {
+    list-style: none;
+    padding: 0;
+}
+
+#inventory-list li {
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#inventory-list li:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+#inventory-list li:active {
+    background-color: rgba(30, 26, 26, 0.8);
+}
+
+/* --- Overlay Background and Buttons --- */
+button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #5a6268;
+}
+
+
+
+/* --- Trashcan Overlay (Second Overlay) --- */
+#overlay1 {
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    background: url('../Room1/Images/trashcan.jpg') no-repeat center center/cover;
+    display: none; /* Hidden by default */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    font-size: 1.5rem;
+    color: white;
+}
+
+
+
+/* --- Back Button inside overlay1 --- */
+#close1 {
+    position: relative;
+    left: 400px;
+    top: 200px;
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#close1:hover {
+    background-color: #9c0f1d;
+}
+
+#close1:active {
+    background-color: #43050c;
+}
+
+.draggable {
+    position: absolute;
+    cursor: grab;
+    user-select: none;
+    transform-origin: center;
+}
+
+#drag-img.pressed {
+    opacity: 0.5; /* Dim the box cutter when it's held */
+    transition: opacity 0.2s ease;
+}
+
+#drag-img {
+    width: 350px;
+    transform: rotate(30deg);
+}
+
+#drag-img1 {
+    width: 200px;
+}
+
+#drag-img2 {
+    width: 200px;
+    top: 30px;
+}
+#drag-img3 {
+    width: 200px;
+    top: 100px;
+    left: 400px;
+}
+#drag-img4 {
+    width: 200px;
+    top: 300px;
+    left: 700px;
+}
+#drag-img5 {
+    width: 200px;
+    top: 350px;
+    left: 400px;
+    transform: rotate(20deg);
+}
+#drag-img6 {
+    width: 200px;
+    top: 350px;
+    left: 400px;
+    transform: rotate(30deg);
+}
+
+#drag-img7 {
+    width: 200px;
+    left: 400px;
+    transform: rotate(30deg);
+}
+
+
+#overlay2 {
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    background: url('../Room1/Images/deskopen.png') no-repeat center center/cover;
+    display: none; /* Hidden by default */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    font-size: 1.5rem;
+    color: white;
+}
+
+#close2 {
+    position: relative;
+    left: 400px;
+    top: 200px;
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#close2:hover {
+    background-color: #8f0d1a;
+}
+
+#close2:active {
+    background-color: #3e0a0d;
+}
+
+#drag-im {
+    width: 150px;
+    top: 260px;
+}
+
+#drag-im1 {
+    width: 200px;
+    top: 270px;
+    left: 450px;
+}
+
+#drag-im2 {
+    width: 200px;
+    top: 200px;
+    left: 600px;
+    transform: rotate(-20deg);
+}
+#drag-im3 {
+    width: 200px;
+    top: 200px;
+    left: 300px;
+    transform: rotate(20deg);
+}
+#drag-im4 {
+    width: 200px;
+    top: 300px;
+}
+#drag-im5 {
+    width: 200px;
+    top: 200px;
+    left: 300px;
+    transform: rotate(20deg);
+}
+
+
+#overlay3 {
+        position: fixed;
+        top: 0; 
+        left: 0;
+        width: 100%; 
+        height: 100%;
+        background: url('../Room1/Images/Corridor.jpg') no-repeat center center/cover;
+        display: none; /* Hidden by default */
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-size: 1.5rem;
+        color: white;
+    }
+
+    
+    #continue1 {
+        position: absolute;
+        top: 350px;
+        left: 625px;
+        padding: 0;
+        width: 40px;
+        height: 40px;
+        border-radius: 25px;
+        transform: rotate(-90deg);
+        background-color: rgba(255, 4, 4, 0.7); 
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 1000;
+    }
+    
+    #continue1 img {
+        width: 40px;
+        height: 40px;
+        color: rgb(244, 3, 3);
+        border-radius: 50%;
+        padding: 10px;
+        
+    }
+    
+    #continue1 img:hover {
+        background-color: rgba(105, 9, 9, 0.9);
+    }
+
+    #continue1 img:active {
+        background-color: rgba(56, 4, 4, 0.9);
+    }
+    

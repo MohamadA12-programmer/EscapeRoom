@@ -1,0 +1,97 @@
+README.txt
+==========
+
+Project Title: Virtual Escape Room.
+Version:1.0.1
+Author: Mohamad Alayli
+Date: 4/27/2025
+
+Overview:
+---------
+This project implements a leaderboard and Registering  system for an escape room game. It involves both front-end and back-end components that communicate using AJAX and PHP to display, submit, and update player scores.
+
+This project meets with the requirements:
+- five PHP pages ( 4 found in the BackEnd Folder and 1 is found in the indexPage Folder).
+
+-----------------------------------------------------
+FRONT-END COMPONENTS:
+-----------------------------------------------------
+
+1. Old WebPages:
+-------------------
+- Most of the old pages have been converted to php except for the TermsAndCondition page is still an HTML page.
+- New HTML pages have been created in the EndingPages Folder.
+
+
+2.AJAX FUNCTIONALITY (EXPLANATION & FLOW):
+----------------------------------------
+
+AJAX (Asynchronous JavaScript and XML) is used in this project to send and receive data from the server without requiring a full page reload. It plays a critical role in both fetching leaderboard data and submitting player scores.
+
+
+3. jQuery
+---------
+- Simplifies the AJAX request and DOM manipulation.
+- Ensures that content is only loaded after the document is fully ready.
+
+4. jQuery & Ajax Usage:
+-----------------------
+-Both were used in the Room1.php and Lboard.php webpages.
+
+5. game script (used in Room1/Basement page)
+--------------------------------------------
+- When the player escapes (via gameWon() function):
+  • The timer is stopped.
+  • The final time is calculated.
+  • An AJAX POST request is sent to "submit_score.php" with the time as payload.
+- On success: Player is redirected to "Escaped.html".
+- On failure: Same redirection occurs, but with an error alert.
+
+-------------------------------
+BACK-END COMPONENTS (PHP + DB):
+-------------------------------
+
+1. fetch_leaderboard.php
+------------------------
+- Located in the "BackEnd" folder.
+- Connects to the database and retrieves the top player scores ordered by time.
+- Returns the results as a JSON array of player objects (rank, username, time).
+
+2. submit_score.php
+-------------------
+- Also located in the "BackEnd" folder.
+- Accepts a POST request containing the player's final completion time.
+- Inserts the score into the database under the current player’s username.
+- Handles database connection and error-checking.
+- Returns success or error status.
+
+3. Database (MySQL)
+-------------------
+- Stores player scores including username and time and some data required to Sign in.
+- Used by both `fetch_leaderboard.php` and `submit_score.php`.
+
+-------------------------
+HOW TO RUN THIS PROJECT:
+-------------------------
+
+1. Start your local server (e.g., XAMPP, WAMP, or MAMP).
+2. Place all files in the web server's root directory (e.g., htdocs).
+3. Inside the Project Folder you will Find escape_room.sql file.
+4. Once your local server is loaded create a database named escape_room.
+5. Import the escape_room.sql in the database by pressing on the import option.
+6. Make sure the MySQL database is set up correctly with the necessary table for player scores.
+7. Load the EscapeRoomProject in a browser to see the leaderboard.
+8. use any browser and write http://localhost/MohamadAlayli_Project1/indexPage/index.php to start the game.
+9. Complete the escape room game to test score submission via AJAX.
+
+-------------------
+ NOTE:
+-------------------
+
+This project showcases interactive front-end development combined with real-time server communication using AJAX, jQuery, and PHP. It provides a dynamic leaderboard that reflects player performance in the game.
+
+Extra word document that hold diagrams related to the project, it can help with understanding how the data flows 
+during a certain scenario and how the database tables function.
+
+**The references for the new assets used for the newly implemented pages are found in the Links txt file in the EndingPages folder.**
+

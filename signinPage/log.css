@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Creepster', cursive;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url("../signinPage/Images/log.jpg") no-repeat center center/cover;
+}
+
+.wrapper {
+    position: relative;
+    width: 400px;
+    height: 500px;
+    background: #000000;
+    box-shadow: 0 0 20px red;
+    border-radius: 20px;
+    padding: 40px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.7);
+    border: 3px solid #8b0000;
+}
+
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.wrapper.active .form-wrapper.sign-in {
+    transform: translateY(-450px);
+}
+
+.wrapper .form-wrapper.sign-up {
+    position: absolute;
+    top: 450px;
+    left: 0;
+}
+
+.wrapper.active .form-wrapper.sign-up {
+    transform: translateY(-450px);
+}
+
+h2 {
+    font-size: 32px;
+    color: #ff0000;
+    text-align: center;
+}
+
+.input-group {
+    position: relative;
+    margin: 30px 0;
+    border-bottom: 2px solid #fff;
+}
+
+.input-group label {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #fff;
+    pointer-events: none;
+    transition: 0.3s ease-in-out; 
+}
+
+.input-group input {
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    color: #fff;
+    padding: 0 5px;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.input-group input:focus ~ label,
+.input-group input:valid ~ label {
+    top: -5px;
+}
+
+.input-group input[type="email"]:focus ~ label,
+.input-group input[type="email"]:not(:placeholder-shown) ~ label {
+    top: -5px;
+}
+
+.remember {
+    margin: -5px 0 15px 5px;
+}
+
+.remember label {
+    color: #fff;
+    font-size: 14px;
+}
+
+.remember label input {
+    accent-color: #ff0000;
+}
+
+button {
+    width: 100%;
+    height: 40px;
+    background: #ff0000;
+    box-shadow: 0 0 10px #ff0000;
+    font-size: 16px;
+    color: black;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+}
+
+button:hover {
+    background: #8b0000;
+    box-shadow: 0 0 15px #8b0000;
+}
+
+button:active {
+    background: #3b0202;
+}
+
+.signUp-link {
+    font-size: 14px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.signUp-link p {
+    color: #fff;
+}
+
+.signUp-link p a {
+    color: #ff0000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.signUp-link p a:hover {
+    text-decoration: underline;
+}
+
+.remember1 {
+    margin: -5px 0 15px 5px;
+}
+
+.remember1 label {
+    color: #fff;
+    font-size: 14px;
+}
+.remember1 a{
+    color: blue;
+    text-decoration: none;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.remember1 a:hover{
+    color: violet;
+
+
+}
+
+.remember1 label input {
+    accent-color: #ff0000;
+}
+
+.error-message, .success-message {
+    text-align: center;
+    padding: 10px 15px;
+    margin: 10px auto 0 auto;
+    width: 90%;
+    max-width: 300px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    display: block;
+}
+
+.error-message {
+    background-color: rgba(255, 0, 0, 0.15);
+    color: #d60000;
+    border: 1px solid #f44336;
+}
+
+.success-message {
+    background-color: rgba(0, 255, 0, 0.15);
+    color: #008000;
+    border: 1px solid #00cc66;
+}
+
+
